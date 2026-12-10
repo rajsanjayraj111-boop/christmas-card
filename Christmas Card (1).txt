@@ -1,0 +1,250 @@
+index.html 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Magical Christmas Wish</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ min-height:100vh;
+ background:
+ radial-gradient(ellipse at top,#174b39 0%,#071b16 55%,#020b09 100%);
+ color:#fff;
+ font-family:'Montserrat',sans-serif;
+ text-align:center;
+ overflow-x:hidden;
+}
+.snow{
+ position:fixed;top:-15px;color:white;
+ pointer-events:none;z-index:10;
+ animation:fall linear infinite;
+}
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(360deg)}
+}
+.wrapper{padding:35px 16px 50px;position:relative}
+.top{
+ letter-spacing:5px;color:#e9d39b;
+ font-size:10px;font-weight:600;
+}
+h1{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(55px,13vw,82px);
+ color:#f5d991;
+ font-weight:400;margin:25px 0 0;
+ text-shadow:0 0 25px #e5b65a55;
+}
+.subtitle{
+ color:#e5d9bd;letter-spacing:4px;
+ font-size:11px;margin:8px 0 28px;
+}
+.line{
+ width:75px;height:1px;
+ background:linear-gradient(90deg,transparent,#e8c77b,transparent);
+ margin:20px auto;
+}
+.tree{
+ font-size:100px;
+ filter:drop-shadow(0 0 22px #e9bd5c55);
+ animation:sway 4s ease-in-out infinite;
+}
+@keyframes sway{
+ 0%,100%{transform:rotate(-2deg)}
+ 50%{transform:rotate(2deg)}
+}
+.card{
+ max-width:440px;margin:20px auto;
+ padding:32px 23px;
+ border:1px solid #c9a85d;
+ border-radius:5px;
+ background:linear-gradient(145deg,#ffffff0d,#ffffff03);
+ box-shadow:0 15px 60px #0007,inset 0 0 30px #e9c77b09;
+ position:relative;
+}
+.card:before{
+ content:"✦";
+ position:absolute;top:10px;left:14px;
+ color:#e9c77b;font-size:16px;
+}
+.card:after{
+ content:"✦";
+ position:absolute;bottom:10px;right:14px;
+ color:#e9c77b;font-size:16px;
+}
+.small{
+ color:#d8c18b;
+ letter-spacing:3px;font-size:10px;
+}
+.card h2{
+ font-family:'Cormorant Garamond',serif;
+ font-size:36px;color:#f6d991;
+ font-weight:500;margin:12px 0;
+}
+.dear{
+ font-family:'Cormorant Garamond',serif;
+ font-size:22px;color:#e8dfce;
+}
+.name{
+ font-family:'Great Vibes',cursive;
+ font-size:49px;color:#f5d58a;
+ margin:8px 0 20px;
+ overflow-wrap:anywhere;
+}
+.message{
+ font-family:'Cormorant Garamond',serif;
+ font-size:21px;line-height:1.7;
+ color:#f1eadc;
+}
+.wish{
+ color:#e9c982;
+ font-family:'Cormorant Garamond',serif;
+ font-size:24px;font-style:italic;
+ line-height:1.5;
+}
+.gifts{font-size:35px;margin:20px 0}
+.signature{
+ font-family:'Great Vibes',cursive;
+ color:#eacb86;font-size:30px;
+}
+.editor{
+ max-width:440px;margin:25px auto;
+ padding:22px;
+ background:#ffffff0a;
+ border:1px solid #ffffff22;
+ border-radius:8px;
+}
+.editor h3{
+ font-family:'Cormorant Garamond',serif;
+ color:#f5d991;font-size:25px;
+}
+input{
+ width:100%;padding:15px;
+ background:#102b22;color:white;
+ border:1px solid #c9a85d;
+ border-radius:4px;font-size:15px;
+ outline:none;text-align:center;
+}
+input::placeholder{color:#b8b8a9}
+button{
+ padding:14px 20px;margin:9px 3px 0;
+ background:linear-gradient(135deg,#e6c77f,#b18a43);
+ color:#17251b;border:0;
+ font-size:11px;font-weight:700;
+ letter-spacing:1px;border-radius:3px;
+ cursor:pointer;
+}
+button:hover{filter:brightness(1.15)}
+.footer{
+ color:#a9b8a8;font-size:10px;
+ letter-spacing:2px;margin-top:30px;
+}
+.star{color:#e6c77f;font-size:20px}
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+<div class="top">✦ THE SEASON OF LOVE & JOY ✦</div>
+
+<h1>Merry Christmas</h1>
+<div class="subtitle">A LITTLE MAGIC • A LOT OF LOVE</div>
+
+<div class="tree">🎄</div>
+
+<div class="card">
+<div class="small">✦ A SPECIAL CHRISTMAS WISH ✦</div>
+
+<h2>Christmas 2026</h2>
+
+<div class="line"></div>
+
+<div class="dear">Dear</div>
+<div class="name" id="displayName">Someone Special</div>
+
+<p class="message">
+May the magic of Christmas fill your heart
+with endless happiness, your home with warmth,
+and your life with countless blessings.
+</p>
+
+<p class="wish">
+May every little dream come true
+and every moment bring a reason to smile.
+</p>
+
+<div class="gifts">🎁 ✨ 🕯️</div>
+
+<div class="line"></div>
+
+<p class="message">
+Wishing you and your loved ones
+a beautiful Christmas filled with
+peace, love and unforgettable memories.
+</p>
+
+<div class="signature">With Love ❤️</div>
+<div class="star">✦ ✦ ✦</div>
+</div>
+
+<div class="editor">
+<h3>Make It Personal</h3>
+<p style="font-size:12px;color:#c7d3c8">
+Write a name to create a special greeting.
+</p>
+<input id="nameInput" placeholder="Enter someone's name">
+<button onclick="changeName()">UPDATE NAME ✨</button>
+<br>
+<button onclick="shareCard()">SHARE GREETING ↗</button>
+</div>
+
+<div class="footer">
+MADE WITH LOVE • CHRISTMAS 2026
+</div>
+</div>
+
+<script>
+function changeName(){
+ let n=document.getElementById('nameInput').value.trim();
+ if(n){
+ document.getElementById('displayName').textContent=n;
+ }else{
+ alert('Please enter a name!');
+ }
+}
+function shareCard(){
+ let n=document.getElementById('displayName').textContent;
+ let message=`🎄 Merry Christmas 2026! 🎄
+
+Dear ${n},
+
+May the magic of Christmas fill your heart with endless happiness, your home with warmth, and your life with countless blessings.
+
+May every little dream come true. Wishing you peace, love and unforgettable memories. ❤️
+
+With Love! ✨`;
+ if(navigator.share){
+ navigator.share({title:'Merry Christmas 2026',text:message});
+ }else{
+ navigator.clipboard.writeText(message);
+ alert('Greeting copied!');
+ }
+}
+for(let i=0;i<55;i++){
+ let s=document.createElement('div');
+ s.className='snow';
+ s.textContent=Math.random()>.5?'❄':'.';
+ s.style.left=Math.random()*100+'%';
+ s.style.fontSize=(10+Math.random()*15)+'px';
+ s.style.opacity=Math.random();
+ s.style.animationDuration=(5+Math.random()*9)+'s';
+ s.style.animationDelay=(-Math.random()*12)+'s';
+ document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
